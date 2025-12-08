@@ -10,7 +10,7 @@ El juego incluye:
 - Diferentes niveles y enemigos  
 - Interfaz intuitiva y atractiva  
 
-## Descarg
+## Descarga
 Descarga los archivos del juego desde el siguiente enlace de Drive:  
 [Acceder al juego](https://drive.google.com/drive/u/1/folders/1ouSq_ASC4jI74kro8cWDcCcT-TW5IKeA)  
 
